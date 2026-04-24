@@ -30,6 +30,7 @@ imagenes/
 .quarto/
 _freeze/
 *_files/
+!docs/*_files/
 dashboard/ASHIRA_narrativa.html
 
 /.quarto/
